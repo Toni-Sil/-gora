@@ -9,6 +9,7 @@ credentials/
 
 # Dados pessoais e execução local
 /data/
+backend/data/
 /recordings/
 /exports/
 /backups/

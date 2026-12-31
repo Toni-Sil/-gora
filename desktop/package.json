@@ -1,0 +1,12 @@
+{
+  "name": "agora-desktop",
+  "version": "0.8.0",
+  "description": "Ágora — Interlocutora Intelectual por Voz (Shell Desktop)",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "dependencies": {
+    "electron": "^29.2.0"
+  }
+}
